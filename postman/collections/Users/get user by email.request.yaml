@@ -1,0 +1,7 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/user/by-email?email=shahd@gmail.com
+method: GET
+queryParams:
+  email: shahd@gmail.com
+order: 3000
