@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/comment/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"userId\": 1,\r
+
+    \    \"content\": \"updated comment tany\"\r
+
+    }"
+order: 2000

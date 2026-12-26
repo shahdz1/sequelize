@@ -1,0 +1,16 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/post/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"alllo\",\r
+
+    \  \"content\": \"byee\",\r
+
+    \  \"userId\": 2\r
+
+    }"
+order: 1000

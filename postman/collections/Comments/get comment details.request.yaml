@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/comment/details/3
+method: GET
+order: 6000

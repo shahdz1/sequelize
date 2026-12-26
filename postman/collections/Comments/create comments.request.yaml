@@ -1,0 +1,40 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/comment/
+method: POST
+body:
+  type: json
+  content: "[\r
+
+    \  {\r
+
+    \    \"content\": \"tamam\",\r
+
+    \    \"userId\": 3,\r
+
+    \    \"postId\": 1\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"content\": \"haha\",\r
+
+    \    \"userId\": 2,\r
+
+    \    \"postId\": 3\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"content\": \"mmmmmmmmmhh\",\r
+
+    \    \"userId\": 10,\r
+
+    \    \"postId\": 1\r
+
+    \  }\r
+
+    ]"
+order: 1000

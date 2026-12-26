@@ -1,0 +1,16 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/comment/find-or-create
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"postId\": 1,\r
+
+    \    \"userId\": 1,\r
+
+    \    \"content\": \"\"\r
+
+    }"
+order: 3000

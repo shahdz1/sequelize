@@ -1,0 +1,7 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/comment/search?word=haha
+method: GET
+queryParams:
+  word: haha
+order: 4000

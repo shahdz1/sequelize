@@ -1,0 +1,7 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/post/1/?userId=1
+method: DELETE
+queryParams:
+  userId: "1"
+order: 2000
